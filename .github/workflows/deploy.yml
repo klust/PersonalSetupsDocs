@@ -21,16 +21,16 @@ jobs:
         with:
           python-version: '3.14'
 
-      - name: install mkdocs
+      - name: install properdocs
         run: |
             pip install -r requirements.txt
-            mkdocs --version
+            properdocs --version
 
       - name: build docs
         # We do a build first to ensure that building works as expected.
         # We don't use --strict as we do want to ignore some warnings.
         # run: mkdocs build --strict
-        run: mkdocs build
+        run: properdocs build
 
       - name: deploy docs
-        run: mkdocs gh-deploy --force
+        run: properdocs gh-deploy --force

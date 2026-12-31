@@ -3,7 +3,7 @@ site_url: https://klust.github.io/PersonalSetupsDocs
 site_dir: "site/PersonalSetupsDocs"
 
 theme:
-  name: material
+  name: materialx
   features:
     - navigation.instant
     - navigation.tracking
